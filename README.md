@@ -9,6 +9,8 @@
 
 <img src="profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" width="49%" /> <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages" width="49%" />
 
+<img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" width="49%" /> <img src="profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" width="49%" />
+
 Earlier work: [nexrad-levelii-pipeline](https://github.com/JoshuaNewport/nexrad-levelii-pipeline) and [nexrad-leveliii-pipeline](https://github.com/JoshuaNewport/nexrad-leveliii-pipeline), both archived and replaced by stratoform-ingest.
 
 More at [weather-nomad.com](https://weather-nomad.com).
